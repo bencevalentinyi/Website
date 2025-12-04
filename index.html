@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Work in progress</title>
+
+  <style>
+    :root {
+      --bg: #0f172a;      /* háttér */
+      --fg: #e2e8f0;      /* szöveg */
+      --muted: #94a3b8;
+      --accent: #22d3ee;  /* akcentus */
+      --card: #111827;
+      --border: #1f2937;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      display: grid;
+      place-items: center;
+      background: var(--bg);
+      color: var(--fg);
+      font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+      padding: 24px;
+    }
+    .card {
+      width: 100%;
+      max-width: 720px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+    h1 {
+      font-size: 28px;
+      margin: 0 0 8px;
+      letter-spacing: 0.2px;
+    }
+    .subtitle {
+      color: var(--muted);
+      margin: 0 0 18px;
+    }
+    .progress {
+      height: 8px;
+      background: #0b1220;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      margin: 18px 0 12px;
+    }
+    .bar {
+      width: 32%;                /* állapotsáv (állítható) */
+      height: 100%;
+      background: linear-gradient(90deg, var(--accent), #3b82f6);
+      box-shadow: 0 0 12px rgba(34, 211, 238, 0.6);
+      transition: width 300ms ease;
+    }
+    .meta {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      color: var(--muted);
+      font-size: 14px;
+      border-top: 1px dashed var(--border);
+      padding-top: 12px;
+      margin-top: 12px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="card" role="main" aria-label="Work in progress panel">
+    <h1>Work in progress</h1>
+    <p class="subtitle">Az oldal fejlesztés alatt áll. Hamarosan érkezik a teljes verzió.</p>
+    
+    <div class="meta">
+      <span>Utolsó frissítés: 2025-12-04</span>
+      <span>Verzió: 0.3</span>
+      <span>Átmenetileg „noindex”</span>
+    </div>
+  </main>
+</body>
+</html>
